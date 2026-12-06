@@ -1,4 +1,4 @@
-# Haseeb Javed — Developer Portfolio (TXON Internship Task 01)
+# Haseeb Javed - Developer Portfolio (TXON Internship Task 01)
 
 A personal software engineering portfolio for **Haseeb Javed** (Full-Stack & AI Automation Engineer), built with semantic HTML5, CSS3 Flexbox, vanilla JavaScript, and an Express.js backend message handler.
 
