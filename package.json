@@ -1,0 +1,21 @@
+{
+  "name": "simple-portfolio-express",
+  "version": "1.0.0",
+  "description": "One-page personal portfolio website with an Express.js contact message handler",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "express",
+    "html5",
+    "css",
+    "flexbox"
+  ],
+  "author": "Haseeb Javed",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
