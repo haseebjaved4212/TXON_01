@@ -1,3 +1,5 @@
+![Haseeb Javed Developer Portfolio Banner](./Haseeb%20Javed%20Developer%20Portfolio%20Banner.png)
+
 # Haseeb Javed - Developer Portfolio (TXON Internship Task 01)
 
 A personal software engineering portfolio for **Haseeb Javed** (Full-Stack & AI Automation Engineer), built with semantic HTML5, CSS3 Flexbox, vanilla JavaScript, and an Express.js backend message handler.
@@ -20,6 +22,8 @@ A personal software engineering portfolio for **Haseeb Javed** (Full-Stack & AI 
 - `style.css` — Flexbox layout, editorial dark palette, responsive breakpoints, and `prefers-reduced-motion` support
 - `script.js` — Mobile navigation toggle, scroll reveal observer, and `fetch('/send-message')` form handler
 - `server.js` — Express static file server and `POST /send-message` endpoint
+- `haseeb_javed_favicon.png` — Personal `HJ` monogram favicon
+- `Haseeb Javed Developer Portfolio Banner.png` — Repository banner image
 - `package.json` — Dependencies and npm scripts
 - `README.md` — Project documentation and setup instructions
 
